@@ -1,6 +1,6 @@
 pkgname=nss
-pkgver=3.115
-pkgrel=1
+pkgver=3.117
+pkgrel=2
 pkgdesc="Network Security Services"
 arch=('x86_64')
 url="https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS"
@@ -15,7 +15,7 @@ depends=(
 )
 source=(https://archive.mozilla.org/pub/security/nss/releases/NSS_${pkgver//./_}_RTM/src/${pkgname}-${pkgver}.tar.gz
     https://www.linuxfromscratch.org/patches/downloads/nss/nss-standalone-1.patch)
-sha256sums=(ac2a47fb33bd79320159144e01c0d4af9a937a2d928c7c77ff06f5d9507861ab
+sha256sums=(5786b523a2f2e9295ed10d711960d2e33cd620bb80d6288443eda43553a51996
     87bb1af0b11fd41311b9899187f6e4b3fca9940651123c7bc836ec7497d2da84)
 
 prepare() {
